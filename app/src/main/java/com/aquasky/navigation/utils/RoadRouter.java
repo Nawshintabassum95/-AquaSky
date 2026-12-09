@@ -378,8 +378,8 @@ public class RoadRouter {
         return res;
     }
 
-    // ------------------------------------------------------------------ internals
-    /** Dijkstra: skips every edge that is blocked for the vehicle (when enforce == true). */
+
+    /*Dijkstra: skips every edge that is blocked for the vehicle (when enforce == true). */
     private static List<Edge> dijkstra(int src, int dst, Rule rule, boolean enforce) {
         int n = NODES.size();
         double[] dist = new double[n];
